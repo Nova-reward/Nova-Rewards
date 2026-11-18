@@ -4,7 +4,10 @@
   "description": "TypeScript bindings for Nova Rewards Soroban smart contracts.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": ["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit"
